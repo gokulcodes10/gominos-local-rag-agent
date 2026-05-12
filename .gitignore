@@ -1,0 +1,17 @@
+venv/
+.venv/
+
+__pycache__/
+*.pyc
+
+.env
+
+chroma_db/
+Thumbs.db
+
+.vscode/
+.idea/
+
+.streamlit/
+
+*.log
